@@ -36,7 +36,7 @@ Published waves ran auth and CSRF sweeps. Gate quality on the published close: *
 | InvoicePlane waves 1–2 | CodeIgniter 3.4 public OSS benchmark on recorded journeys |
 | Q07 CI3 conformance | Java adapter behaves like CodeIgniter 3 APIs (83 fixtures) |
 
-Q07 is **not** one of the four application migration waves. Do not add its 83 fixtures into the 858 journey total.
+Q07 is **not** one of the four application migration waves. Do not add its 83 fixtures into the 858 fixture total.
 
 ## Sanitization
 

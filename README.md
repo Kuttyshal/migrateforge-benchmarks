@@ -6,7 +6,7 @@ Sanitized **100/100/100** parity scorecards for MigrateForge’s published PHP �
 
 | Suite | Role | Result |
 | --- | --- | --- |
-| **4 migrated waves** | WA Blast Pro waves 1–2 + InvoicePlane waves 1–2 | **858** verified journeys at **100/100/100** parity (193+379+133+153), write-effect diffs **0** |
+| **4 migrated waves** | WA Blast Pro waves 1–2 + InvoicePlane waves 1–2 | **858** verified fixtures at **100/100/100** parity (193+379+133+153), write-effect diffs **0** |
 | **Q07 CI3 conformance** | CodeIgniter 3 adapter suite (not an app migration wave) | **83/83** fixtures at **100/100/100** |
 
 Both application suites are **benchmarks**, not client projects. WA Blast Pro is MigrateForge’s own production multi-tenant SaaS (source is **not** in this repo). InvoicePlane is open source: [InvoicePlane/InvoicePlane](https://github.com/InvoicePlane/InvoicePlane).
@@ -34,6 +34,8 @@ On every compared recorded journey in the wave:
 
 Plus **write-effect differences = 0** (database mutations and outbound API payloads).
 
+A fixture is one recorded request/response pair; a journey may contain many fixtures. The **858** total counts fixtures.
+
 Behaviour that was never recorded is outside the claim. See [methodology.md](methodology.md).
 
 ## Free size/risk reports (not parity)
@@ -42,6 +44,7 @@ These measure application size and risk for pricing. They are **not** parity res
 
 - [wa-blast-pro free report (PDF)](https://migrateforge.com/samples/wa-blast-pro.pdf)
 - [InvoicePlane free report (PDF)](https://migrateforge.com/samples/invoiceplane.pdf)
+- [WA Blast Pro sample Assessment (PDF)](https://migrateforge.com/samples/wa-blast-pro-assessment.pdf) (26,436 PHP LOC)
 
 ## What this repo does **not** contain
 

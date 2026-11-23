@@ -4,7 +4,7 @@ Canonical public record: [https://migrateforge.com/proof/](https://migrateforge.
 
 ## What this is
 
-A tiny CI3 surface that exercises the Java adapter APIs MigrateForge uses for CodeIgniter 3.4-class applications. It is **not** one of the four application migration waves and must **not** be added into the 858 verified-journey total.
+A tiny CI3 surface that exercises the Java adapter APIs MigrateForge uses for CodeIgniter 3.4-class applications. It is **not** one of the four application migration waves and must **not** be added into the 858 verified-fixture total.
 
 ## Parity
 

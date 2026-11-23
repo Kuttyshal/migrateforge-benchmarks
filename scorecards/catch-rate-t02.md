@@ -15,6 +15,8 @@ Excluded rate = caught / (caught + missed) after dropping EQUIVALENT and operato
 | WA Blast Pro wave 1 | **57.14%** | 24/42 | 53.33% (24/45) |
 | InvoicePlane wave 1 | **35.89%** | 14/39 | 33.33% (14/42) |
 
+NOT_REACHED and COVERAGE_GAP sites are counted as misses rather than excluded, so these rates understate what the checker does on routes the capture actually covers.
+
 WA Blast Pro wave 2 has no seeded catch-rate record (parity verify remains 379/379).
 
 ## Five critical categories (seeded)
@@ -22,9 +24,11 @@ WA Blast Pro wave 2 has no seeded catch-rate record (parity verify remains 379/3
 | Category | WA Blast Pro wave 1 | InvoicePlane wave 1 |
 | --- | --- | --- |
 | Lost writes (`SKIP_SIDE_EFFECT`) | 100% (3/3) | 100% (1/1) |
-| Outgoing calls (`OUTBOUND_PAYLOAD`) | 100% (2/2) | not 100% — NOT_REACHED |
-| Escaping (`MISSING_ESCAPE`) | not 100% (2/3) | not 100% (2/3) |
-| HTTP status | 100% (3/3) | not 100% (2/3) |
-| Access control (AUTH / CSRF / TENANT) | not 100% of reached (AUTH 0/3, CSRF 2/2, TENANT NOT_REACHED) | not 100% (AUTH 2/3, CSRF 0/3, TENANT 0/2) |
+| Outgoing calls (`OUTBOUND_PAYLOAD`) | 100% (2/2) | not exercised (0 sites reached) |
+| Escaping (`MISSING_ESCAPE`) | 2/3 | 2/3 |
+| HTTP status | 100% (3/3) | 2/3 |
+| Access control (AUTH / CSRF / TENANT) | AUTH 0/3, CSRF 2/2, TENANT not exercised (0 sites reached) | AUTH 2/3, CSRF 0/3, TENANT not exercised (0 sites reached) |
+
+Seeded detection of access-control faults is the weakest category. It is not the only control: the authentication and CSRF sweeps run as separate gates on every verify, independently of mutation testing.
 
 Source methodology: MigrateForge internal T02 harness notes; numbers match the published proof page.
