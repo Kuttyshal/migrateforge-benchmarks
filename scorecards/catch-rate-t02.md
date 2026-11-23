@@ -10,7 +10,7 @@ Excluded rate = caught / (caught + missed) after dropping EQUIVALENT and operato
 
 ## Waves (record)
 
-| Wave | Excluded rate | Caught / missed | Raw |
+| Wave | Excluded rate | Caught / considered | Raw |
 | --- | ---: | ---: | ---: |
 | WA Blast Pro wave 1 | **57.14%** | 24/42 | 53.33% (24/45) |
 | InvoicePlane wave 1 | **35.89%** | 14/39 | 33.33% (14/42) |
