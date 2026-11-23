@@ -40,11 +40,11 @@ Behaviour that was never recorded is outside the claim. See [methodology.md](met
 
 ## Free size/risk reports (not parity)
 
-These measure application size and risk for pricing. They are **not** parity results and contain **no** source code:
+These measure application size and risk for pricing. They are **not** parity results and contain **no** source code. USD list amounts use **1 USD = 92.80 INR** (as of 23 November 2026).
 
-- [wa-blast-pro free report (PDF)](https://migrateforge.com/samples/wa-blast-pro.pdf)
+- [wa-blast-pro free report (PDF)](https://migrateforge.com/samples/wa-blast-pro.pdf) (26,436 PHP LOC)
 - [InvoicePlane free report (PDF)](https://migrateforge.com/samples/invoiceplane.pdf)
-- [WA Blast Pro sample Assessment (PDF)](https://migrateforge.com/samples/wa-blast-pro-assessment.pdf) (26,436 PHP LOC)
+- [WA Blast Pro sample Assessment (PDF)](https://migrateforge.com/samples/wa-blast-pro-assessment.pdf) (26,436 PHP LOC — same LOC as the free report)
 
 ## What this repo does **not** contain
 

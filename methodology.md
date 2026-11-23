@@ -48,4 +48,4 @@ This repository publishes **scorecards only**. It does not redistribute:
 
 ## Honest middle (InvoicePlane wave 2)
 
-A finished 100/100/100 figure alone does not show effort. On InvoicePlane wave 2 (49 units, 1,667 lines of PHP across six CRUD modules), the first full three-way comparison after the generated application would start matched **82%** of distinct journeys. Hand fixes reached **100%** at **9.7** fixes per 1,000 lines of PHP — mostly adapter-layer fixes that benefit the next CodeIgniter application. That story is also on the proof page.
+A finished 100/100/100 figure alone does not show effort. On InvoicePlane wave 2 — 49 units, 1,667 lines of PHP across six CRUD modules (the migrated wave 2, not wave 2 of the indicative free-report plan) — the first full three-way comparison after the generated application would start matched **82%** of distinct journeys. Hand fixes reached **100%** at **9.7** fixes per 1,000 lines of PHP — mostly adapter-layer fixes that benefit the next CodeIgniter application. That story is also on the proof page.
