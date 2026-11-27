@@ -58,7 +58,7 @@ These measure application size and risk for pricing. They are **not** parity res
 - [InvoicePlane free report (PDF)](https://migrateforge.com/samples/invoiceplane.pdf)
 - [WA Blast Pro sample Assessment (PDF)](https://migrateforge.com/samples/wa-blast-pro-assessment.pdf) (26,436 PHP LOC — same LOC as the free report)
 
-The sample Assessment leaves PHP runtime version empty. The analyzer records a runtime only from `composer.json` `require.php` or a supplied `php -i` intake. WA Blast Pro has no `composer.json`. That empty field is a gap, not a detected version.
+**PHP version: not determined.** `composer.json` declares no `require.php` constraint, and no `php -i` output was supplied for this application. Attach a `php -i` dump from the production host and this report will state the running version and its end-of-life date. Until then, end-of-life status is unconfirmed — we don't infer a production runtime from a Dockerfile or a local image tag, because a wrong version would make the security timeline wrong in our favour.
 
 ## What this repo does **not** contain
 
