@@ -17,7 +17,7 @@ Excluded rate = caught / (caught + missed) after dropping EQUIVALENT and operato
 
 NOT_REACHED and COVERAGE_GAP sites are counted as misses rather than excluded, so these rates understate what the checker does on routes the capture actually covers.
 
-WA Blast Pro wave 2 has no seeded catch-rate record (parity verify remains 379/379).
+WA Blast Pro wave 2 has no seeded catch-rate record. Its parity result is separate: Java-route 379/379 · 182/182 · 77/77 and system 657/657 · 343/343 · 161/161, both 100.00%, which is a result and not the 95% gate.
 
 ## Five critical categories (seeded)
 
