@@ -1,8 +1,10 @@
 # Methodology
 
-Canonical narrative and numbers: [https://migrateforge.com/proof/](https://migrateforge.com/proof/)
+The only canonical public record is [https://migrateforge.com/proof/](https://migrateforge.com/proof/).
 
-Engine commit `f67bea2`, tag `adr066-replay-router`. InvoicePlane source `aaeea1e`. WA Blast Pro source `985a566`.
+**Withdrawn, 6 December 2026.** Do not cite 2,054 compared fixture rows, 100.00% parity, 367 fixtures as a completed result, the per-wave figures 193/193, 379/379, 133/133, and 153/153, or the catch rates 57.14% and 35.89% as current. The 27 November 2026 note that replaced an earlier 858-fixture figure with 2,054 rows is withdrawn with them.
+
+Engine commit `f67bea2`, tag `adr066-replay-router`, is a historical pin. The numbers previously published from it are not current.
 
 ## Recorded journeys
 
@@ -27,9 +29,9 @@ Each gate reports three rates. They are results when a wave is published. They a
 | De-duplicated | Share of distinct behaviours after near-identical journeys are collapsed |
 | Route-weighted | Match rate weighted so a handful of noisy endpoints cannot dominate |
 
-The gate blocks cutover until the **lowest** of those three numbers is at or above **95%** and write-effect differences are **0**. The published waves measured 100.00% on both gates. That is better than the gate requires.
+The gate blocks cutover until the **lowest** of those three numbers is at or above **95%** and write-effect differences are **0**.
 
-Requests that cannot be compared are counted, not dropped. Three to four per wave are marked skipped with the reason stated — layout-library URLs the migrated app returns 404 for, and requests the PHP application itself answered with a 500 during recording. Journeys a wave does not replay carry explicit out-of-wave rows.
+Requests that cannot be compared are counted, not dropped. Three to four per wave are marked skipped with the reason stated: layout-library URLs the migrated app returns 404 for, and requests the PHP application itself answered with a 500 during recording. Journeys a wave does not replay carry explicit out-of-wave rows.
 
 ## Write-effect gate
 
@@ -37,17 +39,15 @@ Parity also compares database mutations, outgoing API calls, and mail. **Write-e
 
 ## Auth / CSRF and quality
 
-Published waves ran auth and CSRF sweeps. Gate quality on the published close: **0 critical**, **0 HIGH** findings.
+Auth and CSRF sweeps on the withdrawn publication are not a current result. See the proof page.
 
 ## Application waves vs Q07
 
 | Suite | What it proves |
 | --- | --- |
 | WA Blast Pro waves 1–2 | Plain PHP multi-tenant SaaS, source `985a566`, 660 recorded fixtures |
-| InvoicePlane waves 1–2 | CodeIgniter 3 public OSS benchmark, source `aaeea1e`, 367 recorded fixtures |
-| Q07 CI3 conformance | Java adapter behaves like CodeIgniter 3 APIs (83 fixtures) |
-
-Q07 is **not** one of the four application waves. Do not add its 83 fixtures into the 2,054 compared-fixture-row total.
+| InvoicePlane waves 1–2 | CodeIgniter 3 public OSS benchmark, source `aaeea1e`. In progress. See the proof page. |
+| Q07 CI3 conformance | Not a current result. Withdrawn with the scorecards on 6 December 2026. |
 
 ## Sanitization
 
@@ -57,10 +57,6 @@ This repository publishes **scorecards only**. It does not redistribute:
 - captures, HAR files, or fixture bodies
 - internal run IDs, LLM spend, or local paths
 
-## Honest middle (InvoicePlane wave 2)
+## Withdrawal, 6 December 2026
 
-The finished 100% result on its own does not show effort, and it is not the cutover gate. On InvoicePlane wave 2 — 49 units, 1,667 lines of PHP across six CRUD modules (the migrated wave 2, not wave 2 of the indicative free-report plan) — the first full three-way comparison after the generated application would start matched **82%** of distinct journeys. Hand fixes took the result to **100%** at **9.7** fixes per 1,000 lines of PHP — mostly adapter-layer fixes that benefit the next CodeIgniter application. The gate remains 95% on the lowest of the three rates and zero write-effect differences.
-
-## Correction — 27 November 2026
-
-An earlier publication counted only Java-routed requests (133, 153, 193, and 379) and called the sum 858 fixtures at 100% parity. Requests to routes not yet migrated were sent to Java, answered with a 404, and dropped from the count. Those coverage denominators (193/194, 379/380, 134/138, 153/153) belonged to that method. They are withdrawn. The scorecards in this repo replace them.
+The scorecards in this repository do not replace the earlier publication with a new current result. Both the earlier 858-fixture figure and the later tables are withdrawn. The proof page is the record.
