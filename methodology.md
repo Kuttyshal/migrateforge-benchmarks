@@ -1,8 +1,8 @@
 # Methodology
 
-The only canonical public record is [https://migrateforge.com/proof/](https://migrateforge.com/proof/).
+The published measurement for InvoicePlane wave 1 and WA Blast Pro waves 1 and 2 is [certificates/2026-12-10.md](certificates/2026-12-10.md). The product narrative is [https://migrateforge.com/proof/](https://migrateforge.com/proof/).
 
-**Withdrawn, 6 December 2026.** Do not cite 2,054 compared fixture rows, 100.00% parity, 367 fixtures as a completed result, the per-wave figures 193/193, 379/379, 133/133, and 153/153, or the catch rates 57.14% and 35.89% as current. The 27 November 2026 note that replaced an earlier 858-fixture figure with 2,054 rows is withdrawn with them.
+**Withdrawn, 6 December 2026.** Do not cite 2,054 compared fixture rows, 100.00% parity, 367 fixtures as a completed result, the scorecard figures 193/193, 379/379, 133/133, and 153/153, or the catch rates 57.14% and 35.89% as current. The 27 November 2026 note that replaced an earlier 858-fixture figure with 2,054 rows is withdrawn with them. The 10 December certificates re-measure three waves; quote those rates only from that file, with their denominators. 133/133 and 153/153 are not re-issued.
 
 Engine commit `f67bea2`, tag `adr066-replay-router`, is a historical pin. The numbers previously published from it are not current.
 
@@ -51,12 +51,14 @@ Auth and CSRF sweeps on the withdrawn publication are not a current result. See 
 
 ## Sanitization
 
-This repository publishes **scorecards only**. It does not redistribute:
+This repository publishes scorecards and parity certificates. It does not redistribute:
 
 - application source (except pointing at public InvoicePlane upstream)
-- captures, HAR files, or fixture bodies
-- internal run IDs, LLM spend, or local paths
+- captures, HAR files, or fixture files
+- LLM spend or local paths
+
+A certificate names the plan, snapshot, run, and Java commit it is bound to, and may quote the differing bytes of an open item.
 
 ## Withdrawal, 6 December 2026
 
-The scorecards in this repository do not replace the earlier publication with a new current result. Both the earlier 858-fixture figure and the later tables are withdrawn. The proof page is the record.
+The scorecards in this repository do not replace the earlier publication with a new current result. Both the earlier 858-fixture figure and the later tables are withdrawn. The 10 December 2026 certificates are a separate measurement and do not revive those scorecards.

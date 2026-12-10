@@ -2,7 +2,13 @@
 
 Sanitized notes for MigrateForge’s published PHP to Java 21 / Spring Boot migration benchmarks.
 
-**The only canonical public record is [https://migrateforge.com/proof/](https://migrateforge.com/proof/).**
+**Published measurement, 10 December 2026:** [certificates/2026-12-10.md](certificates/2026-12-10.md). The product narrative is [https://migrateforge.com/proof/](https://migrateforge.com/proof/).
+
+## Certificates, 10 December 2026
+
+Three parity certificates: InvoicePlane wave 1, WA Blast Pro wave 1, and WA Blast Pro wave 2. Each covers one wave. The content hash is the SHA-256 of the canonical JSON with that id left blank. Cite a rate only with the denominator and the open items in that file.
+
+193/193 and 379/379 appear there as this measurement's Java-route gates. They are not the withdrawn scorecard figures.
 
 ## Withdrawn, 6 December 2026
 
@@ -14,13 +20,13 @@ The scorecards in this repository are not current results. Withdrawn on 6 Decemb
 - catch rates 57.14% and 35.89%
 - the 27 November 2026 correction that presented 2,054 rows as the replacement for an earlier 858-fixture figure
 
-Do not cite any of those as the current record. What was measured, what is in progress, and what was withdrawn is on the proof page.
+Do not cite any of those scorecard figures as the current record. 133/133, 153/153, the 2,054-row total, the 858-fixture total, and the catch rates are not re-issued. The 10 December certificates are the published measurement for the three waves they name.
 
 Both application suites are benchmarks, not client projects. WA Blast Pro is MigrateForge’s own production multi-tenant SaaS (source is not in this repo). InvoicePlane is open source: [InvoicePlane/InvoicePlane](https://github.com/InvoicePlane/InvoicePlane).
 
 ## Scorecards
 
-Each file below states the same withdrawal. None of them is a current result.
+Each file below states the 6 December withdrawal. None of them is a current result. InvoicePlane wave 1 and WA Blast Pro waves 1 and 2 point at the 10 December certificate.
 
 - [WA Blast Pro wave 1](scorecards/wa-blast-pro-wave-1.md)
 - [WA Blast Pro wave 2](scorecards/wa-blast-pro-wave-2.md)

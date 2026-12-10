@@ -1,8 +1,9 @@
 cff-version: 1.2.0
 title: MigrateForge public benchmarks
 message: >-
-  Withdrawn on 6 December 2026. These scorecards are not the current record.
-  The only canonical public record is https://migrateforge.com/proof/.
+  Parity certificates issued 10 December 2026 for InvoicePlane wave 1 and
+  WA Blast Pro waves 1 and 2. Scorecards withdrawn on 6 December 2026 are
+  not the current record.
 type: dataset
 authors:
   - family-names: Palanisamy
