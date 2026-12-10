@@ -8,7 +8,7 @@ Sanitized notes for MigrateForge’s published PHP to Java 21 / Spring Boot migr
 
 Three parity certificates: InvoicePlane wave 1, WA Blast Pro wave 1, and WA Blast Pro wave 2. Each covers one wave. The content hash is the SHA-256 of the canonical JSON with that id left blank. Cite a rate only with the denominator and the open items in that file.
 
-193/193 and 379/379 appear there as this measurement's Java-route gates. They are not the withdrawn scorecard figures.
+193/193 and 379/379 appear there as this measurement's Java-route gates. They are not the withdrawn scorecard figures. WA Blast Pro wave 1 was re-measured the same day: strict HTML, including inline script content, is 193/193. The content id `sha256:96a3d083b6964b3d89c93a2ba3b279f72dbab684b03261409aca7eb7b942c966` attested the earlier 191/193 certificate and is not the id of that re-measurement.
 
 ## Withdrawn, 6 December 2026
 
